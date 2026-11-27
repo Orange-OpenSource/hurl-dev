@@ -30,7 +30,7 @@ $ curl --location --remote-name https://github.com/Orange-OpenSource/hurl/releas
 $ sudo apt update && sudo apt install ./hurl_${VERSION}_amd64.deb
 ```
 
-For Ubuntu 26.04, Hurl can can install using `apt` (the version may be different from the latest available one):
+For Ubuntu 26.04, Hurl can be installed using `apt` (the version may be different from the latest available one):
 
 ```shell
 $ sudo apt update && sudo apt install hurl
